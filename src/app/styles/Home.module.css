@@ -1,0 +1,76 @@
+.alderStyleHome {
+  max-width: 100%;
+  min-height: 100vh;
+  background: url("https://images.unsplash.com/photo-1550547660-5d719a574887?q=80&w=764&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D") no-repeat center/cover;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  font-family: "Poppins", sans-serif;
+}
+
+.overlayBox {
+  background: rgba(0, 0, 0, 0.55);
+  padding: 4rem 3rem;
+  border-radius: 15px;
+  color: #fff;
+  max-width: 700px;
+}
+
+.motto {
+  font-size: 20px;
+  font-weight: bold;
+  letter-spacing: 5px;
+  margin-bottom: 0.5rem;
+}
+
+.heading {
+  font-size: 40px;
+  margin: 0.5rem 0;
+}
+
+.subtitle {
+  font-size: 1.2rem;
+  line-height: 1.6;
+  margin-bottom: 2rem;
+  color: #ddd;
+}
+
+.buttonGroup {
+  display: flex;
+  justify-content: center;
+  gap: 1rem;
+}
+
+.primaryBtn,
+.secondaryBtn {
+  padding: 0.8rem 1.8rem;
+  font-size: 1rem;
+  font-weight: 600;
+  border: none;
+  cursor: pointer;
+  border-radius: 30px;
+  transition: all 0.3s ease;
+  text-decoration: none;
+  text-align: center;
+}
+
+.primaryBtn {
+  background-color: #35240dff;
+  color: #fff;
+}
+
+.primaryBtn:hover {
+  background-color: #5d4825;
+}
+
+.secondaryBtn {
+  background-color: transparent;
+  border: 2px solid #35240dff;
+  color: #fff;
+}
+
+.secondaryBtn:hover {
+  background-color: #5d4825;
+  color: #fff;
+}

@@ -1,0 +1,175 @@
+.page {
+  padding: 40px;
+  background: #f9f9f9;
+  min-height: 100vh;
+}
+
+.title {
+  font-size: 2rem;
+  font-weight: bold;
+  margin-bottom: 30px;
+  text-align: center;
+  color: #4b2e14;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 20px;
+}
+
+.card {
+  background: white;
+  border-radius: 10px;
+  padding: 20px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+  text-align: center;
+  transition: all 0.3s;
+  color: #2e1f0d;
+}
+
+.imageContainer {
+  width: 100%;
+  height: 200px;
+  overflow: hidden;
+  border-radius: 8px;
+  position: relative;
+}
+
+.image {
+  object-fit: cover;
+  border-radius: 8px;
+}
+
+.name {
+  font-size: 1.25rem;
+  font-weight: 600;
+  margin: 15px 0 10px;
+  color: #2e1f0d;
+}
+
+.desc {
+  color: #fff;
+  font-size: 0.95rem;
+  margin-bottom: 10px;
+}
+
+.price {
+  font-size: 1.1rem;
+  font-weight: bold;
+  color: #8b5e34;
+  margin-bottom: 15px;
+}
+
+.button {
+  background: #4b2e14;
+  color: white;
+  border: none;
+  padding: 10px 15px;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.button:hover {
+  background: #5b3a1b;
+}
+
+.cardButtons {
+  display: flex;
+  gap: 10px;
+  margin-top: 10px;
+}
+
+.detailsBtn {
+  flex: 1;
+  text-align: center;
+  background-color: #82561e;
+  color: white;
+  padding: 8px 12px;
+  border-radius: 5px;
+  text-decoration: none;
+}
+
+.detailsBtn:hover {
+  background-color: #a6724d;
+}
+
+.deleteBtn {
+  flex: 1;
+  background-color: #ff4d4d;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  padding: 8px 12px;
+}
+
+.deleteBtn:hover {
+  background-color: #ff1a1a;
+}
+/* Wrapper to center form */
+.formWrapper {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin: 30px 0;
+}
+
+/* Vertical form */
+.productFormVertical {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  width: 100%;
+  max-width: 400px;
+}
+
+.productFormVertical input {
+  padding: 10px;
+  border-radius: 5px;
+  border: 1px solid #e9be62;
+  color: #fff;
+  background-color: #2e1f0d;
+}
+
+.productFormVertical button {
+  padding: 10px;
+  border-radius: 5px;
+  background-color: #82561e;
+  color: white;
+  border: none;
+  cursor: pointer;
+}
+
+.productFormVertical button:hover {
+  background-color: #a6724d;
+}
+
+/* Card Buttons */
+.cardButtons {
+  display: flex;
+  gap: 8px;
+  margin-top: 10px;
+  flex-wrap: wrap;
+}
+
+.detailsBtn, .editBtn, .deleteBtn {
+  flex: 1;
+  text-align: center;
+  padding: 6px 10px;
+  border-radius: 5px;
+  text-decoration: none;
+  color: white;
+  border: none;
+  cursor: pointer;
+}
+
+.detailsBtn { background-color: #82561e; }
+.detailsBtn:hover { background-color: #a6724d; }
+
+.editBtn { background-color: #007bff; }
+.editBtn:hover { background-color: #0056b3; }
+
+.deleteBtn { background-color: #ff4d4d; }
+.deleteBtn:hover { background-color: #ff1a1a; }

@@ -1,0 +1,62 @@
+.page {
+  padding: 40px;
+  background: #f9f9f9;
+  min-height: 100vh;
+}
+
+.title {
+  font-size: 2rem;
+  font-weight: bold;
+  margin-bottom: 20px;
+  text-align: center;
+  color: #4b2e14;
+}
+
+.container {
+  background: #fff;
+  max-width: 800px;
+  width: 100%;
+  margin: 0 auto;
+  text-align: center;
+  border-radius: 20px;
+  box-shadow: 0 12px 30px rgba(0, 0, 0, 0.15);
+  padding: 40px 30px;
+  transition: transform 0.3s ease;
+}
+
+.container:hover {
+  transform: translateY(-5px);
+}
+
+
+.image {
+  border-radius: 10px;
+  object-fit: cover;
+}
+
+.desc {
+  margin-top: 20px;
+  font-size: 1rem;
+  color: #555;
+}
+
+.price {
+  font-size: 1.2rem;
+  font-weight: bold;
+  color: #8b5e34;
+  margin-top: 15px;
+}
+.backButton {
+  display: inline-block;
+  margin-top: 20px;
+  padding: 10px 15px;
+  background: #4b2e14;
+  color: white;
+  border-radius: 6px;
+  text-decoration: none;
+  transition: 0.3s;
+}
+
+.backButton:hover {
+  background: #5b3a1b;
+}
